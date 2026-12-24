@@ -1,8 +1,12 @@
 <!-- unofficial:start -->
 > [!IMPORTANT]
-> **Unofficial. This is not Courtney Rose's account, site or repository.** This home was made by a friend, Christopher
-> ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Courtney Rose. Courtney Rose has not been asked, and has not agreed to anything here.
-> The real front door is Courtney Rose's own site: **<https://myarchitectera.com/>**. What this home is not: [`UNOFFICIAL.md`](UNOFFICIAL.md).
+> **Unofficial. This is not Courtney Rose's account, site or repository.** A friend, Christopher
+> ([drasticstatic](https://github.com/drasticstatic) on GitHub), made it as a tribute, beside Courtney Rose's own site.
+> **Courtney Rose has not been asked, and has not agreed to anything here.**
+>
+> **The real front door is Courtney Rose's own site: <https://myarchitectera.com/>**
+>
+> One word from Courtney Rose, and this is changed, handed over or gone. What this home is not: [`UNOFFICIAL.md`](UNOFFICIAL.md).
 <!-- unofficial:end -->
 
 <!-- readme-standard: 2026-11-02 -->
