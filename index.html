@@ -3,9 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Courtney-McClure · Reading Room</title>
-<meta name="description" content="The public reading room of Courtney-McClure on GitHub: only the pages an owner has chosen to share. Members read everything in the private room.">
+<title>Reading room | A home set up for Courtney Rose by a friend (unofficial)</title>
+<meta name="description" content="Unofficial. The reading room of a home on GitHub set up for Courtney Rose by a friend. Courtney Rose's own site is myarchitectera.com.">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="author" content="Christopher (drasticstatic on GitHub), a friend. Not Courtney Rose.">
+<link rel="author" href="https://github.com/drasticstatic">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Reading room: a home set up for Courtney Rose by a friend (unofficial)","url":"https://courtney-mcclure.github.io/reading-room-public/","author":{"@type":"Person","name":"drasticstatic","url":"https://github.com/drasticstatic"},"creator":{"@type":"Person","name":"drasticstatic","url":"https://github.com/drasticstatic"},"publisher":{"@type":"Person","name":"drasticstatic","url":"https://github.com/drasticstatic"},"about":{"@type":"Person","name":"Courtney Rose","sameAs":["https://myarchitectera.com/"]}}</script>
 <meta name="color-scheme" content="light dark">
 <style>
   :root { --bg:#fffbfe; --card:#ffffff; --ink:#330a2c; --soft:#63425c; --line:#ecc9e5; --accent:#6f1761; --hot:#a3218e; --tint:#fcedf9; }
@@ -35,14 +38,140 @@
   .muted { color: var(--soft); font-size: .92rem; }
   footer { margin-top: 40px; color: var(--soft); font-size: .85rem; border-top: 1px solid var(--line); padding-top: 14px; }
   @media (prefers-reduced-motion: no-preference) { .card, ul.files li { transition: transform .15s ease; } .card:hover, ul.files li:hover { transform: translateY(-2px); } }
+  /* Who made this home: the notice, the badge that stays, and the banner for a browser without JavaScript. */
+  .strip { position: sticky; top: 0; z-index: 5; background: var(--tint); color: var(--ink); padding: 0 16px; }
+  .strip > * { max-width: 828px; margin-inline: auto; }
+  .badge { display: none; width: 100%; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: inherit; font-weight: 700; text-align: left; text-decoration: underline dotted var(--hot) 2px; text-underline-offset: .3em; cursor: pointer; }
+  .nojs { padding: 12px 0; } .nojs p { margin: 4px 0; }
+  .notice-ready .badge { display: block; } .notice-ready .nojs { display: none; }
+  html:not(.notice-ready) .strip { position: static; }
+  html:has(#notice[open]) { overflow: hidden; }
+  .own { display: block; background: #330a2c; color: #fcedf9; padding: 20px 16px; text-decoration: none; }
+  .own span { display: block; max-width: 828px; margin-inline: auto; color: #f8d2f1; }
+  .own .label { color: #fcedf9; font-weight: 700; font-size: clamp(1.875rem, 6vw, 3.25rem); line-height: 1.15; letter-spacing: -.02em; text-decoration: underline #ee9fe0 .06em; text-underline-offset: .16em; }
+  a.own:focus-visible { outline: 3px solid #ee9fe0; outline-offset: -6px; }
+  #notice { width: min(100% - 2rem, 38rem); max-height: calc(100dvh - 2rem); margin: auto; padding: 0; overflow-y: auto; border: 0; border-radius: 8px; background: var(--bg); color: var(--ink); font-size: 1.125rem; }
+  #notice::backdrop { background: rgb(51 10 44 / .92); }
+  #notice .in { display: grid; gap: 12px; padding: clamp(1.5rem, 5vw, 2.5rem); }
+  #notice h2 { display: block; margin: 0; font-size: clamp(1.625rem, 5vw, 2.125rem); line-height: 1.15; }
+  .answer { display: grid; place-items: center; min-height: 52px; padding: 8px 20px; border: 2px solid var(--accent); border-radius: 6px; background: none; color: var(--accent); font: inherit; text-align: center; text-decoration: none; cursor: pointer; }
+  .answer.strong { min-height: 64px; background: var(--accent); color: var(--bg); font-size: 1.25rem; font-weight: 700; }
+  .badge:focus-visible, .answer:focus-visible { outline: 3px solid var(--hot); outline-offset: 4px; }
+  @media print { .badge, #notice { display: none !important; } .nojs { display: block !important; } }
 </style>
 </head>
 <body>
+<div class="strip">
+  <button type="button" class="badge" data-notice-open aria-haspopup="dialog">Unofficial: set up by a friend</button>
+  <div class="nojs" role="note" aria-label="Unofficial: set up by a friend">
+    <p><strong>This is not Courtney Rose’s own site</strong></p>
+    <p>This home was made by a friend, Christopher (<a href="https://github.com/drasticstatic">drasticstatic</a> on GitHub), not by Courtney Rose.</p>
+    <p class="stands">Courtney Rose has not been asked, and has not agreed to anything here.</p>
+    <p>The real front door is Courtney Rose’s own site, myarchitectera.com. <a href="https://myarchitectera.com/">Go to Courtney Rose’s own site</a></p>
+  </div>
+</div>
+<dialog id="notice" role="alertdialog" aria-modal="true" aria-labelledby="notice-title" aria-describedby="notice-words" data-standing="not-asked">
+  <div class="in">
+    <h2 id="notice-title">This is not Courtney&nbsp;Rose’s own site</h2>
+    <div id="notice-words">
+      <p>This home was made by a friend, Christopher (<a href="https://github.com/drasticstatic">drasticstatic</a> on GitHub), not by Courtney Rose.</p>
+      <p class="stands">Courtney Rose has not been asked, and has not agreed to anything here.</p>
+      <p>The real front door is Courtney Rose’s own site, myarchitectera.com.</p>
+    </div>
+    <a class="answer strong" href="https://myarchitectera.com/" data-notice-first>Go to Courtney Rose’s own site</a>
+    <button type="button" class="answer" data-notice-ok>I understand, show me this page</button>
+  </div>
+</dialog>
+<!-- notice-script:start -->
+<script>
+/*
+ * The notice: who made this home. The same file is used by the site, the record and the reading room's window; they share one
+ * address, so one answer covers all three until the tab is closed. It keeps one thing in the browser (sessionStorage), sends
+ * nothing anywhere, and does nothing at all where the browser has no <dialog>: the banner then stays on the page.
+ */
+(function () {
+  var KEY = "unofficial-home-notice";
+  var root = document.documentElement;
+  var answered = false;
+  function box() {
+    return document.getElementById("notice");
+  }
+  function open() {
+    var b = box();
+    if (!b || b.open) return;
+    b.showModal();
+    var first = b.querySelector("[data-notice-first]");
+    if (first) first.focus();
+  }
+  var here = box();
+  if (!here || !here.showModal) return;
+  var standing = here.getAttribute("data-standing") || "";
+  try {
+    answered = sessionStorage.getItem(KEY) === standing;
+  } catch {}
+  root.classList.add("notice-ready");
+
+  document.addEventListener("click", function (event) {
+    var at = event.target.closest ? event.target : null;
+    if (!at) return;
+    if (at.closest("[data-notice-open]")) open();
+    if (at.closest("[data-notice-ok]")) {
+      answered = true;
+      try {
+        sessionStorage.setItem(KEY, standing);
+      } catch {}
+      box().close();
+    }
+  });
+
+  /* Until it is answered, Escape does not put it away, and Tab goes round inside it. */
+  document.addEventListener(
+    "keydown",
+    function (event) {
+      var b = box();
+      if (!b || !b.open) return;
+      /* No shortcut of the page behind it (search, a guide) opens while it is up. */
+      event.stopImmediatePropagation();
+      if (event.key === "Escape" && !answered) event.preventDefault();
+      if (event.key !== "Tab") return;
+      var stops = b.querySelectorAll("a[href], button");
+      var first = stops[0];
+      var last = stops[stops.length - 1];
+      if (event.shiftKey && (document.activeElement === first || !b.contains(document.activeElement))) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && (document.activeElement === last || !b.contains(document.activeElement))) {
+        event.preventDefault();
+        first.focus();
+      }
+    },
+    true,
+  );
+  document.addEventListener(
+    "cancel",
+    function (event) {
+      if (event.target === box() && !answered) event.preventDefault();
+    },
+    true,
+  );
+  document.addEventListener(
+    "close",
+    function (event) {
+      if (event.target === box() && !answered) open();
+    },
+    true,
+  );
+
+  if (!answered) open();
+})();
+</script>
+<!-- notice-script:end -->
+<a class="own" href="https://myarchitectera.com/"><span>Courtney Rose’s own site is not this one. It is here:</span><span class="label">Go to My Architect Era</span><span>myarchitectera.com</span></a>
 <img class="banner" src="banner/banner.svg" alt="The reading room, for visitors: an open ring of twelve plum strokes with room left at the right. One stroke is bright: this repository.">
 <main>
   <h1>The reading room, for visitors</h1>
   <p class="lede">Only the pages an owner of this home has chosen to share. Everything else is read in the private room.</p>
-  <p class="muted">Set up for Courtney Rose by a friend, Christopher (<a href="https://github.com/drasticstatic">drasticstatic</a> on GitHub). This was done before Courtney Rose was asked: one word from Courtney Rose changes it, hands it over or closes it. Nothing here speaks for Courtney Rose. The place to go is <a href="https://myarchitectera.com/">myarchitectera.com</a>.</p>
+  <p class="muted">Unofficial. One word from Courtney Rose changes this home, hands it over or closes it. Nothing here speaks for Courtney Rose.</p>
   <div class="stripe" aria-hidden="true"></div>
 
   <div class="grid">

@@ -1,3 +1,10 @@
+<!-- unofficial:start -->
+> [!IMPORTANT]
+> **Unofficial. This is not Courtney Rose's account, site or repository.** This home was made by a friend, Christopher
+> ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Courtney Rose. Courtney Rose has not been asked, and has not agreed to anything here.
+> The real front door is Courtney Rose's own site: **<https://myarchitectera.com/>**. What this home is not: [`UNOFFICIAL.md`](UNOFFICIAL.md).
+<!-- unofficial:end -->
+
 <!-- readme-standard: 2026-11-02 -->
 <img src="banner/banner.svg" alt="Courtney-McClure, the reading room, for visitors: threads grow from one point toward five others, in plum." width="100%">
 
@@ -5,7 +12,7 @@
 
 *Only the pages an owner of this home has chosen to share.*
 
-Set up for Courtney Rose by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub). This was done before Courtney Rose was asked: one word from Courtney Rose changes it, hands it over or closes it. Nothing here speaks for Courtney Rose. Courtney Rose's own site is <https://myarchitectera.com/>.
+One word from Courtney Rose changes this home, hands it over or closes it. Nothing here speaks for Courtney Rose.
 
 [![Open the reading room](https://img.shields.io/badge/open-the_reading_room-a3218e?style=flat-square)](https://courtney-mcclure.github.io/reading-room-public/)
 ![Kind](https://img.shields.io/badge/Kind-public_room-330a2c?style=flat-square)
