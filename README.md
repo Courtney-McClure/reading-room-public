@@ -5,7 +5,7 @@
 
 *Only the pages an owner of this home has chosen to share.*
 
-Set aside by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub). Nothing here is agreed, and nothing here speaks for Courtney Rose. The place to go is <https://myarchitectera.com/>.
+Set up for Courtney Rose by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub). This was done before Courtney Rose was asked: one word from Courtney Rose changes it, hands it over or closes it. Nothing here speaks for Courtney Rose. Courtney Rose's own site is <https://myarchitectera.com/>.
 
 [![Open the reading room](https://img.shields.io/badge/open-the_reading_room-a3218e?style=flat-square)](https://courtney-mcclure.github.io/reading-room-public/)
 ![Kind](https://img.shields.io/badge/Kind-public_room-330a2c?style=flat-square)
