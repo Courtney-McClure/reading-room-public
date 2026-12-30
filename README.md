@@ -6,6 +6,8 @@
 >
 > **The real front door is Courtney Rose's own site: <https://myarchitectera.com/>**
 >
+> It is still finding its fit with what Courtney Rose is doing, and becomes Courtney Rose's only if Courtney Rose takes the keys.
+>
 > One word from Courtney Rose, and this is changed, handed over or gone. What this home is not: [`UNOFFICIAL.md`](UNOFFICIAL.md).
 <!-- unofficial:end -->
 
@@ -16,7 +18,7 @@
 
 *Only the pages an owner of this home has chosen to share.*
 
-One word from Courtney Rose changes this home, hands it over or closes it. Nothing here speaks for Courtney Rose.
+One word from Courtney Rose changes this home, hands it over or closes it. It is still finding its fit with what Courtney Rose is doing, and becomes Courtney Rose's only if Courtney Rose takes the keys. Nothing here speaks for Courtney Rose.
 
 [![Open the reading room](https://img.shields.io/badge/open-the_reading_room-a3218e?style=flat-square)](https://courtney-mcclure.github.io/reading-room-public/)
 ![Kind](https://img.shields.io/badge/Kind-public_room-330a2c?style=flat-square)
